@@ -46,42 +46,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "tinyinfer: CPU Transformer Inference",
-    description:
-      "A CPU inference engine for small Llama-architecture models, built from first principles. Phase 1 of 6: model loading and a NumPy reference forward pass checked against the official implementation. No speed claims yet.",
-    bullets: [
-      "Wrote a safetensors loader and a NumPy forward pass (RoPE, RMSNorm, grouped-query attention) for SmolLM2-135M and 360M; 12 of 12 greedy runs of 64 tokens match the official implementation.",
-      "Measured logit parity in float32 and float64 (worst float64 difference under 1e-5) and showed the test catches deliberately planted bugs.",
-    ],
-    tech: ["Python", "NumPy", "SafeTensors"],
-    github: "https://github.com/Phantom8420/tinyinfer",
-    featured: true,
-  },
-  {
-    title: "Garage: Verified Parametric Design Loop",
-    description:
-      "A generate-simulate-score loop for 3D-printable parts, with the finite-element solver verified before any design result is trusted. Phase 2 of 5; simulation only, nothing printed or measured yet.",
-    bullets: [
-      "Built a parametric CAD to finite-element pipeline (ten-node tetrahedra, about 4 s per design) that passes 18 of 18 verification cases against analytical solutions and scikit-fem.",
-      "Added a gate that refuses design results until verification passes, and a mesh study over 20 random designs (peak stress within 4.1% of a finer mesh).",
-    ],
-    tech: ["Python", "CadQuery", "Gmsh", "FEA"],
-    github: "https://github.com/Phantom8420/garage",
-    featured: true,
-  },
-  {
-    title: "Landfall: Currency-Aware Market-Entry Ranking",
-    description:
-      "An educational study that ranks which country a company should enter next once currency, rate and macro risk are priced in, worked through for lululemon. Phase 1 (data) done; not investment advice.",
-    bullets: [
-      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 countries, with a SHA-256 manifest and documented data gaps.",
-      "Wrote a single quoting-convention layer for exchange rates, backed by data-integrity and FX-convention tests.",
-    ],
-    tech: ["Python", "pandas", "statsmodels"],
-    github: "https://github.com/Phantom8420/landfall",
-    featured: true,
-  },
-  {
     title: "Aegis: LLM Security Gateway",
     badge: "Hackathon Project",
     description:
@@ -184,16 +148,17 @@ export const skillGroups: { label: string; items: string[] }[] = [
   { label: "LANGUAGES", items: ["Python", "Java", "C++", "JavaScript", "SQL"] },
   {
     label: "DEVELOPMENT",
-    items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "NumPy", "pandas", "Alpaca API"],
+    items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "Alpaca API", "Quantum ML", "Astropy"],
   },
   {
     label: "CYBERSECURITY",
     items: ["Secure Systems", "Network Security", "Threat Analysis", "Data Protection", "LLM Security", "TLS / mTLS"],
   },
+  { label: "BLOCKCHAIN", items: ["Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"] },
   { label: "TOOLS", items: ["Git", "GitHub", "Linux", "Android Studio", "VS Code", "Bash", "Terraform", "Jupyter", "Grafana"] },
   {
-    label: "ENGINEERING & BLOCKCHAIN",
-    items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "Isaac Sim", "Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"],
+    label: "ENGINEERING",
+    items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "FPGA", "Isaac Sim"],
   },
 ];
 
