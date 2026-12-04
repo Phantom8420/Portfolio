@@ -27,17 +27,43 @@ export const resumeExperience = [
 
 export const resumeSkillGroups: { label: string; items: string[] }[] = [
   { label: "Languages", items: ["Python", "Java", "C++", "JavaScript", "SQL"] },
-  { label: "Development", items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "Alpaca API", "Quantum ML", "Astropy"] },
+  { label: "Development", items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "NumPy", "pandas", "Alpaca API"] },
   {
     label: "Cybersecurity",
     items: ["Secure Systems", "Network Security", "Threat Analysis", "Data Protection", "LLM Security", "TLS / mTLS"],
   },
-  { label: "Blockchain", items: ["Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"] },
   { label: "Tools", items: ["Git", "GitHub", "Linux", "Android Studio", "VS Code", "Bash", "Terraform", "Jupyter", "Grafana"] },
-  { label: "Engineering", items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "FPGA", "Isaac Sim"] },
+  { label: "Engineering & Blockchain", items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "Isaac Sim", "Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"] },
 ];
 
 export const resumeProjects = [
+  {
+    title: "tinyinfer",
+    subtitle: "CPU Transformer Inference",
+    tech: "Python, NumPy, SafeTensors",
+    bullets: [
+      "Wrote a safetensors loader and a NumPy forward pass (RoPE, RMSNorm, grouped-query attention) for SmolLM2-135M and 360M; 12 of 12 greedy runs of 64 tokens match the official implementation.",
+      "Measured logit parity in float32 and float64 (worst float64 difference under 1e-5) and showed the test catches deliberately planted bugs.",
+    ],
+  },
+  {
+    title: "Garage",
+    subtitle: "Verified Parametric Design Loop",
+    tech: "Python, CadQuery, Gmsh, FEA",
+    bullets: [
+      "Built a parametric CAD to finite-element pipeline (ten-node tetrahedra, about 4 s per design) that passes 18 of 18 verification cases against analytical solutions and scikit-fem.",
+      "Added a gate that refuses design results until verification passes, and a mesh study over 20 random designs (peak stress within 4.1% of a finer mesh).",
+    ],
+  },
+  {
+    title: "Landfall",
+    subtitle: "Currency-Aware Market-Entry Ranking",
+    tech: "Python, pandas, statsmodels",
+    bullets: [
+      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 countries, with a SHA-256 manifest and documented data gaps.",
+      "Wrote a single quoting-convention layer for exchange rates, backed by data-integrity and FX-convention tests.",
+    ],
+  },
   {
     title: "Aegis",
     subtitle: "LLM Security Gateway",
