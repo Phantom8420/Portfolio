@@ -27,14 +27,13 @@ export const resumeExperience = [
 
 export const resumeSkillGroups: { label: string; items: string[] }[] = [
   { label: "Languages", items: ["Python", "Java", "C++", "JavaScript", "SQL"] },
-  { label: "Development", items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "Alpaca API", "Quantum ML", "Astropy"] },
+  { label: "Development", items: ["Android Development", "Software Architecture", "AI/ML Systems", "TensorFlow", "NumPy", "pandas", "Alpaca API"] },
   {
     label: "Cybersecurity",
     items: ["Secure Systems", "Network Security", "Threat Analysis", "Data Protection", "LLM Security", "TLS / mTLS"],
   },
-  { label: "Blockchain", items: ["Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"] },
   { label: "Tools", items: ["Git", "GitHub", "Linux", "Android Studio", "VS Code", "Bash", "Terraform", "Jupyter", "Grafana"] },
-  { label: "Engineering", items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "FPGA", "Isaac Sim"] },
+  { label: "Engineering & Blockchain", items: ["Robotics", "Embedded Systems", "Control Systems", "Prototyping", "MQTT", "ESP32", "Isaac Sim", "Solidity", "Ethereum", "Smart Contracts", "Web3.py", "Hardhat", "ethers.js"] },
 ];
 
 export const resumeProjects = [
