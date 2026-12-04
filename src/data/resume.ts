@@ -61,7 +61,7 @@ export const resumeProjects = [
     subtitle: "Currency-Aware Market-Entry Ranking",
     tech: "Python, pandas, statsmodels",
     bullets: [
-      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 currencies, with a SHA-256 manifest and documented data gaps.",
+      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 countries, with a SHA-256 manifest and documented data gaps.",
       "Wrote a single quoting-convention layer for exchange rates, backed by data-integrity and FX-convention tests.",
     ],
   },
