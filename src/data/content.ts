@@ -74,10 +74,11 @@ export const projects: Project[] = [
     description:
       "An educational study that ranks which country a company should enter next once currency, rate and macro risk are priced in, worked through for lululemon. Phase 1 (data) done; not investment advice.",
     bullets: [
-      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 currencies, with a SHA-256 manifest and documented data gaps.",
+      "Built a reproducible macro-data pipeline over BIS, IMF, World Bank and FRED sources for 24 countries, with a SHA-256 manifest and documented data gaps.",
       "Wrote a single quoting-convention layer for exchange rates, backed by data-integrity and FX-convention tests.",
     ],
     tech: ["Python", "pandas", "statsmodels"],
+    github: "https://github.com/Phantom8420/landfall",
     featured: true,
   },
   {
